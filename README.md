@@ -1,8 +1,8 @@
-# EXPERIMENT--01-ALP-FOR-8086
- 
-## Name :LINGESHWARI K
-## Roll no :212225220057
-## Date of experiment :23-11-2026
+## EXPERIMENT--01-ALP-FOR-8086
+Name : LINGESHWARI K
+
+Roll no : 212225220057
+
 
 
 
@@ -79,110 +79,140 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 ## Programs for arithmetic  operations
 
-## Addition  of 8 bit ALP 
+## Addition ALP 
 ```
-MOV AL,74H
-MOV BL,69H
-SUB AL,BL
-HLT
-
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+Add ax,bx
+Mov [1200h],ax
+ret
 ```
 
 
 ## Output  
-<img width="1093" height="557" alt="image" src="https://github.com/user-attachments/assets/3a2acb9b-9fef-4373-b800-c0b153756fa9" />
+<img width="1552" height="961" alt="Screenshot 2026-11-18 000041" src="https://github.com/user-attachments/assets/83695ac1-41d8-44f4-8382-b2f70affb6d0" />
 
-
-
-## Subtraction   of 8 bit numbers  ALP 
- ```
-MOV AL,74H
-MOV BL,69H
-SUB AL,BL
-HLT
+ 
+## Subtraction  ALP 
 ```
-## Output
-<img width="1093" height="557" alt="image" src="https://github.com/user-attachments/assets/eb926dc5-68fc-4906-ba80-af41e08ae661" />
+Org 100h
+Mov ax,[1100h]
+Mov bx,[1102h]
+Sub ax, bx
+Mov [1200h], ax
+ret
+```
+ 
+## Output 
+<img width="1722" height="975" alt="Screenshot 2026-11-18 000341" src="https://github.com/user-attachments/assets/7dbe6c0f-bb04-4322-b914-e84954d8d29f" />
+
 
 ## Multiplication alp 
 ```
-org 100h
-MOV AL,75H
-MOV BL,32H
-MUL BL
-HLT
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+Mul bx
+Mov [1200h], ax
+Mov [1202h], dx
 ret
 ```
  ## Output  
-<img width="1081" height="547" alt="image" src="https://github.com/user-attachments/assets/48035a40-5685-45f8-a6eb-7cdeca40a265" />
-
+<img width="1625" height="935" alt="Screenshot 2026-11-18 000836" src="https://github.com/user-attachments/assets/38822a47-e8d7-4b0f-8ded-ba84f7a8f9a6" />
 
 
 ## Division alp 
 ```
-org 100h
-MOV AL,70H
-MOV BL,10H
-DIV BL
-HLT
+Org 100h
+Mov ax, [1100h]
+Mov bx, [1102h]
+div bx
+Mov [1200h], ax
+Mov [1202h], dx
 ret
 ```
+
 ## Output  
-<img width="1102" height="557" alt="image" src="https://github.com/user-attachments/assets/a08596ee-3e5d-4da1-80cf-5c8dfbf5c53a" />
+<img width="1656" height="987" alt="Screenshot 2026-11-18 001053" src="https://github.com/user-attachments/assets/0c46d2ed-cca6-4ce2-a77e-f96a117bd315" />
 
 
-## AND GATE OF 8 BIT ALP:
-
+## Logical AND alp
 ```
-org 100h
-MOV AL,33H
-MOV BL,44H
-AND AL,BL
-HLT
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+And bx,cx
 ret
 ```
-## OUTPUT
-<img width="1110" height="554" alt="image" src="https://github.com/user-attachments/assets/4f96d779-57d8-46e3-97e7-2a1e6523a146" />
+##  Output
+<img width="1546" height="1020" alt="Screenshot 2026-11-18 082257" src="https://github.com/user-attachments/assets/47442e30-720f-4693-930d-893429cb9027" />
 
-## OR GATE OF 8 BIT ALP:
+## Logical OR alp
 ```
-org 100h
-MOV AL,33H
-MOV BL,44H
-OR AL,BL
-HLT
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+OR bx,cx
 ret
 ```
-## OUTPUT
-<img width="1092" height="573" alt="image" src="https://github.com/user-attachments/assets/d2a4178a-645c-45d7-9cc4-994cd3298e94" />
+## Output
+<img width="1480" height="985" alt="Screenshot 2026-11-18 082422" src="https://github.com/user-attachments/assets/ca50df0c-df88-4031-90d7-18e450289302" />
 
-## NOT GATE OF 8 BIT ALP:
+## Logical NAND alp
 ```
-org 100h
-MOV AL,65H
-NOT AL
-HLT
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+AND bx, cx
+NOT bx
 ret
 ```
-## OUTPUT
-<img width="1093" height="548" alt="image" src="https://github.com/user-attachments/assets/24045501-2c20-4b0c-ba94-e5f835de7b6c" />
+## Output
+<img width="1441" height="1012" alt="Screenshot 2026-11-18 082633" src="https://github.com/user-attachments/assets/8d069fbb-0efb-4520-bbfc-ead03fc229b4" />
 
-## XOR GATE OF 8 BIT ALP:
+## Logical NOR alp
 ```
-org 100h
-MOV AL,66H
-MOV BL,77H
-XOR AL,BL
-HLT
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+OR bx,cx
+NOT bx
 ret
 ```
-## OUTPUT
-<img width="1101" height="563" alt="image" src="https://github.com/user-attachments/assets/bc1a27f0-808e-4463-82b1-b71a72c6f1b1" />
+
+## Output
+<img width="1490" height="1021" alt="Screenshot 2026-11-18 082741" src="https://github.com/user-attachments/assets/7950a039-005a-48b8-b34f-8d546613c806" />
+
+## Logical XOR alp
+```
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+XOR bx,cx
+ret
+```
+
+## Output
+<img width="1476" height="1025" alt="Screenshot 2026-11-18 082936" src="https://github.com/user-attachments/assets/5dccf30e-4e6a-403b-ba5d-2f2ef4d99d74" />
+
+## Logical EX-NOR alp
+```
+Org 100h
+Mov bx, [1100h]
+Mov cx, [1102h]
+XOR bx,cx
+NOT bx
+ret
+```
+## Output
+
+<img width="1486" height="1026" alt="Screenshot 2026-11-18 083030" src="https://github.com/user-attachments/assets/af1c86fa-ae41-49f3-a5ed-f6c746fe90cf" />
 
 
 ## Result :
- 
-Thus the program has been executed successfully.
+Thus the execution of ALP on fundamental arithmetic and logical operations was executed successfully 
+
 
 
 
